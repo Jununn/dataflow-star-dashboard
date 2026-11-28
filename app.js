@@ -1,6 +1,6 @@
 /* Public charts only; private data is encrypted in protected.js. */
 (() => {
-let startTotal = 1652;
+let startTotal = 1651;
 const historicalStartTotal = 72;
 const historicalNonZeroDailyCounts = [
   ["2025-06-04", 1], ["2025-06-05", 8], ["2025-06-06", 26], ["2025-06-07", 21],
@@ -143,7 +143,7 @@ const webuiStarMeta = {
   startDate: "2026-07-15",
   endDate: "2026-11-28",
   beforeStart: 24,
-  generatedAt: "2026-11-28T10:44:39.466Z"
+  generatedAt: "2026-11-28T18:41:24.953Z"
 };
 
 const webuiDailyCounts = [
@@ -186,11 +186,11 @@ const webuiDailyCounts = [
 
 const dataflexStarMeta = {
   repo: "OpenDCAI/DataFlex",
-  total: 3805,
+  total: 3813,
   startDate: "2026-04-03",
   endDate: "2026-11-28",
   beforeStart: 104,
-  generatedAt: "2026-11-28T10:44:53.658Z"
+  generatedAt: "2026-11-28T18:41:41.450Z"
 };
 
 const dataflexDailyCounts = [
@@ -253,7 +253,7 @@ const dataflexDailyCounts = [
   ["2026-11-13", 20], ["2026-11-14", 13], ["2026-11-15", 19], ["2026-11-16", 17],
   ["2026-11-17", 9], ["2026-11-18", 25], ["2026-11-19", 4], ["2026-11-20", 15],
   ["2026-11-21", 7], ["2026-11-22", 16], ["2026-11-23", 18], ["2026-11-24", 20],
-  ["2026-11-25", 16], ["2026-11-26", 20], ["2026-11-27", 20], ["2026-11-28", 11]
+  ["2026-11-25", 16], ["2026-11-26", 20], ["2026-11-27", 20], ["2026-11-28", 19]
 ];
 
 let competitorSnapshotDate = dailyCounts.at(-1)[0];
