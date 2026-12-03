@@ -145,7 +145,7 @@ const webuiStarMeta = {
   startDate: "2026-07-15",
   endDate: "2026-12-03",
   beforeStart: 24,
-  generatedAt: "2026-12-03T00:52:44.935Z"
+  generatedAt: "2026-12-03T13:07:14.750Z"
 };
 
 const webuiDailyCounts = [
@@ -189,11 +189,11 @@ const webuiDailyCounts = [
 
 const dataflexStarMeta = {
   repo: "OpenDCAI/DataFlex",
-  total: 3883,
+  total: 3893,
   startDate: "2026-04-03",
   endDate: "2026-12-03",
   beforeStart: 105,
-  generatedAt: "2026-12-03T00:53:03.791Z"
+  generatedAt: "2026-12-03T13:07:35.957Z"
 };
 
 const dataflexDailyCounts = [
@@ -258,7 +258,7 @@ const dataflexDailyCounts = [
   ["2026-11-21", 7], ["2026-11-22", 15], ["2026-11-23", 18], ["2026-11-24", 20],
   ["2026-11-25", 16], ["2026-11-26", 20], ["2026-11-27", 20], ["2026-11-28", 19],
   ["2026-11-29", 16], ["2026-11-30", 17], ["2026-12-01", 22], ["2026-12-02", 15],
-  ["2026-12-03", 2]
+  ["2026-12-03", 12]
 ];
 
 let competitorSnapshotDate = dailyCounts.at(-1)[0];
