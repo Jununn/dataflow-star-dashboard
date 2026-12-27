@@ -151,7 +151,7 @@ const webuiStarMeta = {
   startDate: "2026-07-15",
   endDate: "2026-12-27",
   beforeStart: 24,
-  generatedAt: "2026-12-27T09:14:26.534Z"
+  generatedAt: "2026-12-27T17:16:26.691Z"
 };
 
 const webuiDailyCounts = [
@@ -205,7 +205,7 @@ const dataflexStarMeta = {
   startDate: "2026-04-03",
   endDate: "2026-12-27",
   beforeStart: 105,
-  generatedAt: "2026-12-27T09:14:42.004Z"
+  generatedAt: "2026-12-27T17:16:43.719Z"
 };
 
 const dataflexDailyCounts = [
